@@ -1,4 +1,4 @@
-package org.firstinspires.ftc.teamcode;
+package     org.firstinspires.ftc.teamcode.teaching;
 
 import com.qualcomm.hardware.gobilda.GoBildaPinpointDriver;
 import com.qualcomm.robotcore.eventloop.opmode.OpMode;
